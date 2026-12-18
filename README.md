@@ -1,4 +1,6 @@
-# clean-duplicated-files [![example workflow name](https://github.com/glae/clean-duplicated-files/workflows/build/badge.svg)](https://github.com/glae/clean-duplicated-files/actions)
+# clean-duplicated-files 
+
+![Maintenance mode](https://img.shields.io/badge/status-maintenance%20mode-orange?style=flat-square)
  
 ## Purpose
 
