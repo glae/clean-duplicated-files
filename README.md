@@ -4,7 +4,7 @@
  
 ## Purpose
 
-This is a very simple CLI script to help friends to clean up their photos/files directories.
+This is a very simple [CLI](https://en.wikipedia.org/wiki/Command-line_interface) script to help friends to clean up their photos/files directories.
 
 It can delete duplicated files (same name and size) in **mess folder** when found in **reference folder**.
 It ignores all directory structures (it is not a `diff`-like tool), it only compares files.
